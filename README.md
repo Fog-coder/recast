@@ -137,7 +137,11 @@ All settings live in `.env` (copied from [`.env.example`](.env.example)). Real e
 
 ## Example run
 
-These images come from a real run of the **Fast · Face mesh** preparation on an 11-second clip ([credits](docs/images/CREDITS.md)):
+A real end-to-end result (**Advanced + Face mesh** mode, Higgsfield draft, original audio restored). Left to right: source frame, the depth + face-mesh guidance sent to Seedance, and the generated output. The source is a handheld night-time phone clip with motion blur and several people, which is a hard case for segmentation:
+
+![Real run: source, depth + face-mesh guidance, generated result](docs/images/result-depth-mesh.jpg)
+
+The images below come from a separate real run of the **Fast · Face mesh** preparation on an 11-second clip ([credits](docs/images/CREDITS.md)):
 
 ```bash
 .venv/bin/python workflow.py prepare demo-source.mp4 --mode face_mesh
